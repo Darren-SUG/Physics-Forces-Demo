@@ -1,0 +1,146 @@
+Timestamp,"You are invited to participate as a playtester for a project involving unity implemented physics-based forces. The purpose of this study is to test how realistic the forces that were implemented feel and how fun it is to play with.
+This study is being conducted by Darren Sugihartono, an undergraduate student at Macquarie University currently completing a Bachelor of Games
+Design and Development. This study is being conducted as part of a requirement for the unit COMP3180 “Virtual Reality and Advanced Game Development”.
+If you decide to participate, you will be invited to complete a playthrough of 8 scenes (approx. 15-20 minutes) and a survey per scene about your experience during the playthrough (approx. overall 5-10 minutes).
+The information collected through surveys will be recorded via Google Forms. All data collected will be only accessible by Darren Sugihartono and the COMP3180 supervisors. The data will only be used to evaluate the realism and entertainment value of the implemented forces. The data will be de-identified and will not record any sensitive information. All data will be destroyed January 1st, 2025.
+Participation in this study is entirely voluntary: you are not obliged to participate and if you do decide to participate, you are free to withdraw at any time without having to give a reason and without consequence. Should you have any concerns about the conduct
+of this study, you can contact the COMP3180 supervisors.
+
+I have read (or, where appropriate, have had read to
+me) and understand the information above. Any questions I have asked have been answered to my satisfaction. I agree to participate in this research, knowing that I can withdraw from further participation in the research at any time without consequence. I confirm that I am over 18 years old.",Name and Last Initial:,How realistic did the cubes' movement feel when friction was applied to them in the scene? [Red/Left Cube],How realistic did the cubes' movement feel when friction was applied to them in the scene? [Blue/Right Cube],Why did one cube feel more/less realistic if you rated them differently?,How fun did you find interacting with the cubes when friction was applied to them in the scene?,Do you have any comments or feedback regarding the force of friction and/or how it was applied to cubes in the scene?,How realistic did the cubes' movement feel when gravity was applied to them in the scene? [Red/Left Cube],How realistic did the cubes' movement feel when gravity was applied to them in the scene? [Blue/Right Cube],Why did one cube feel more/less realistic if you rated them differently?,How fun did you find interacting with the cubes when gravity was applied to them in the scene?,Do you have any comments or feedback regarding the force of gravity and/or how it was applied to cubes in the scene?,How realistic did the cubes' movement feel when drag was applied to them in the scene? [Red/Left Cube],How realistic did the cubes' movement feel when drag was applied to them in the scene? [Blue/Right Cube],Why did one cube feel more/less realistic if you rated them differently?,How fun did you find interacting with the cubes when drag was applied to them in the scene?,Do you have any comments or feedback regarding the force of drag and/or how it was applied to cubes in the scene?,"How realistic did the cube's movement feel when buoyancy, gravity and drag were applied to it in the scene?","How fun did you find interacting with the cube when buoyancy, gravity and drag were applied to it in the scene?","Do you have any comments or feedback regarding the forces of buoyancy, gravity and drag and/or how they were applied to the cube in the scene?",How realistic did the cubes' movement feel when magnetism and friction were applied to them in the scene?,How fun did you find interacting with the cubes when magnetism and friction were applied to them in the scene?,Do you have any comments or feedback regarding the forces of magnetism and friction and/or how they were applied to cubes in the scene?,"How realistic did the cubes' movement feel when buoyancy, magnetism, gravity, drag and friction were applied to them in the scene?","How fun did you find interacting with the cubes when buoyancy, magnetism, gravity, drag and friction were applied to them in the scene?","Do you have any comments or feedback regarding the forces of buoyancy, magnetism, gravity, drag and friction and/or how they were applied to cubes in the scene?","How realistic did the cube's movement feel when elasticity, gravity and drag were applied to it in the scene?","How fun did you find interacting with the cube when elasticity, gravity and drag were applied to them in the scene?","Do you have any comments or feedback regarding the forces of elasticity, gravity and drag and/or how they were applied to the cube in the scene?","How realistic did the cubes' movement feel when elasticity, magnetism, gravity and drag were applied to it in the scene?","How fun did you find interacting with the cubes when elasticity, magnetism, gravity and drag were applied to them in the scene?","Do you have any comments or feedback regarding the forces of elasticity, magnetism, gravity and drag and/or how they were applied to cubes in the scene?","Rank the scenes on how realistic they felt:
+Scene 1 - Friction
+Scene 2 - Gravity
+Scene 3 - Drag
+Scene 4 - Buoyancy + Gravity + Drag
+Scene 5 - Magnetism + Friction
+Scene 6 - Buoyancy + Magnetism + Gravity + Drag + Friction
+Scene 7 - Elasticity + Gravity + Drag
+Scene 8 - Elasticity + Magnetism + Gravity + Drag [Scene 1]","Rank the scenes on how realistic they felt:
+Scene 1 - Friction
+Scene 2 - Gravity
+Scene 3 - Drag
+Scene 4 - Buoyancy + Gravity + Drag
+Scene 5 - Magnetism + Friction
+Scene 6 - Buoyancy + Magnetism + Gravity + Drag + Friction
+Scene 7 - Elasticity + Gravity + Drag
+Scene 8 - Elasticity + Magnetism + Gravity + Drag [Scene 2]","Rank the scenes on how realistic they felt:
+Scene 1 - Friction
+Scene 2 - Gravity
+Scene 3 - Drag
+Scene 4 - Buoyancy + Gravity + Drag
+Scene 5 - Magnetism + Friction
+Scene 6 - Buoyancy + Magnetism + Gravity + Drag + Friction
+Scene 7 - Elasticity + Gravity + Drag
+Scene 8 - Elasticity + Magnetism + Gravity + Drag [Scene 3]","Rank the scenes on how realistic they felt:
+Scene 1 - Friction
+Scene 2 - Gravity
+Scene 3 - Drag
+Scene 4 - Buoyancy + Gravity + Drag
+Scene 5 - Magnetism + Friction
+Scene 6 - Buoyancy + Magnetism + Gravity + Drag + Friction
+Scene 7 - Elasticity + Gravity + Drag
+Scene 8 - Elasticity + Magnetism + Gravity + Drag [Scene 4]","Rank the scenes on how realistic they felt:
+Scene 1 - Friction
+Scene 2 - Gravity
+Scene 3 - Drag
+Scene 4 - Buoyancy + Gravity + Drag
+Scene 5 - Magnetism + Friction
+Scene 6 - Buoyancy + Magnetism + Gravity + Drag + Friction
+Scene 7 - Elasticity + Gravity + Drag
+Scene 8 - Elasticity + Magnetism + Gravity + Drag [Scene 5]","Rank the scenes on how realistic they felt:
+Scene 1 - Friction
+Scene 2 - Gravity
+Scene 3 - Drag
+Scene 4 - Buoyancy + Gravity + Drag
+Scene 5 - Magnetism + Friction
+Scene 6 - Buoyancy + Magnetism + Gravity + Drag + Friction
+Scene 7 - Elasticity + Gravity + Drag
+Scene 8 - Elasticity + Magnetism + Gravity + Drag [Scene 6]","Rank the scenes on how realistic they felt:
+Scene 1 - Friction
+Scene 2 - Gravity
+Scene 3 - Drag
+Scene 4 - Buoyancy + Gravity + Drag
+Scene 5 - Magnetism + Friction
+Scene 6 - Buoyancy + Magnetism + Gravity + Drag + Friction
+Scene 7 - Elasticity + Gravity + Drag
+Scene 8 - Elasticity + Magnetism + Gravity + Drag [Scene 7]","Rank the scenes on how realistic they felt:
+Scene 1 - Friction
+Scene 2 - Gravity
+Scene 3 - Drag
+Scene 4 - Buoyancy + Gravity + Drag
+Scene 5 - Magnetism + Friction
+Scene 6 - Buoyancy + Magnetism + Gravity + Drag + Friction
+Scene 7 - Elasticity + Gravity + Drag
+Scene 8 - Elasticity + Magnetism + Gravity + Drag [Scene 8]","Rank the scenes on how fun they were to play with:
+Scene 1 - Friction
+Scene 2 - Gravity
+Scene 3 - Drag
+Scene 4 - Buoyancy + Gravity + Drag
+Scene 5 - Magnetism + Friction
+Scene 6 - Buoyancy + Magnetism + Gravity + Drag + Friction
+Scene 7 - Elasticity + Gravity + Drag
+Scene 8 - Elasticity + Magnetism + Gravity + Drag [Scene 1]","Rank the scenes on how fun they were to play with:
+Scene 1 - Friction
+Scene 2 - Gravity
+Scene 3 - Drag
+Scene 4 - Buoyancy + Gravity + Drag
+Scene 5 - Magnetism + Friction
+Scene 6 - Buoyancy + Magnetism + Gravity + Drag + Friction
+Scene 7 - Elasticity + Gravity + Drag
+Scene 8 - Elasticity + Magnetism + Gravity + Drag [Scene 2]","Rank the scenes on how fun they were to play with:
+Scene 1 - Friction
+Scene 2 - Gravity
+Scene 3 - Drag
+Scene 4 - Buoyancy + Gravity + Drag
+Scene 5 - Magnetism + Friction
+Scene 6 - Buoyancy + Magnetism + Gravity + Drag + Friction
+Scene 7 - Elasticity + Gravity + Drag
+Scene 8 - Elasticity + Magnetism + Gravity + Drag [Scene 3]","Rank the scenes on how fun they were to play with:
+Scene 1 - Friction
+Scene 2 - Gravity
+Scene 3 - Drag
+Scene 4 - Buoyancy + Gravity + Drag
+Scene 5 - Magnetism + Friction
+Scene 6 - Buoyancy + Magnetism + Gravity + Drag + Friction
+Scene 7 - Elasticity + Gravity + Drag
+Scene 8 - Elasticity + Magnetism + Gravity + Drag [Scene 4]","Rank the scenes on how fun they were to play with:
+Scene 1 - Friction
+Scene 2 - Gravity
+Scene 3 - Drag
+Scene 4 - Buoyancy + Gravity + Drag
+Scene 5 - Magnetism + Friction
+Scene 6 - Buoyancy + Magnetism + Gravity + Drag + Friction
+Scene 7 - Elasticity + Gravity + Drag
+Scene 8 - Elasticity + Magnetism + Gravity + Drag [Scene 5]","Rank the scenes on how fun they were to play with:
+Scene 1 - Friction
+Scene 2 - Gravity
+Scene 3 - Drag
+Scene 4 - Buoyancy + Gravity + Drag
+Scene 5 - Magnetism + Friction
+Scene 6 - Buoyancy + Magnetism + Gravity + Drag + Friction
+Scene 7 - Elasticity + Gravity + Drag
+Scene 8 - Elasticity + Magnetism + Gravity + Drag [Scene 6]","Rank the scenes on how fun they were to play with:
+Scene 1 - Friction
+Scene 2 - Gravity
+Scene 3 - Drag
+Scene 4 - Buoyancy + Gravity + Drag
+Scene 5 - Magnetism + Friction
+Scene 6 - Buoyancy + Magnetism + Gravity + Drag + Friction
+Scene 7 - Elasticity + Gravity + Drag
+Scene 8 - Elasticity + Magnetism + Gravity + Drag [Scene 7]","Rank the scenes on how fun they were to play with:
+Scene 1 - Friction
+Scene 2 - Gravity
+Scene 3 - Drag
+Scene 4 - Buoyancy + Gravity + Drag
+Scene 5 - Magnetism + Friction
+Scene 6 - Buoyancy + Magnetism + Gravity + Drag + Friction
+Scene 7 - Elasticity + Gravity + Drag
+Scene 8 - Elasticity + Magnetism + Gravity + Drag [Scene 8]",Which scene was your overall favourite and why?,Any Other Feedback?
+2024/10/21 2:11:20 PM GMT+11,I agree,Kayson,4 (very realistic),3 (moderately realistic),the left cube take off was slow but then increased like a car - where as righ clube didn't ever gain speed,2 (somewhat fun),reset should reset all values. Reset position button would be better name (but also add a reset all values button :) ),4 (very realistic),3 (moderately realistic),"the right cube felt like it dropped at consisten speed, where as left felt like it sped up like an actual dropped object.",5 (extremely fun),"I wanted to have a no gravity option - floating :) then maybe i could make the cubes hit each other :D also, kinda want them to wrap around (but not necessity at all for this play test)",4 (very realistic),2 (somewhat realistic),left hand side drops with increasing speed - more realistic,2 (somewhat fun),too many values to look at - comparing apples and oranges,2 (somewhat realistic),3 (moderately fun),I wanted the bobbing/ bouncing when it came to top of water after messing with the values.,2 (somewhat realistic),3 (moderately fun),bbit hard to figure out the controls - so much writing means i've just started ignoring it :/,2 (somewhat realistic),4 (very fun),hard to get them to react decreased realism - why does water change it that much? also UI hard to navigate :/,3 (moderately realistic),4 (very fun),hard to see what damper did,3 (moderately realistic),5 (extremely fun),great but UI is overwhelming,Scene 2,Scene 1,Scene 4,Scene 5,Scene 8,Scene 7,Scene 3,Scene 6,Scene 2,Scene 8,Scene 7,Scene 6,Scene 5,Scene 4,Scene 2,Scene 3,gravity - simple but bouncy ,this question was the wrong axis for easy filling in. UI is overwhelming.
+2024/10/25 1:51:06 PM GMT+11,I agree,Auston Chang,4 (very realistic),4 (very realistic),,4 (very fun),,4 (very realistic),4 (very realistic),,4 (very fun),,4 (very realistic),4 (very realistic),,3 (moderately fun),,4 (very realistic),4 (very fun),,4 (very realistic),4 (very fun),,4 (very realistic),4 (very fun),,4 (very realistic),4 (very fun),,4 (very realistic),4 (very fun),,Rank 6,Rank 7,Rank 8 (least realistic),Rank 2,Rank 5,Rank 1 (most realstic),Rank 4,Rank 3,Rank 6,Rank 7,Rank 8 (least fun),Rank 2,Rank 5,Rank 1 (most fun),Rank 4,Rank 3,"6, more realistic through the environment such as in water and including many physical elements.",
+2024/10/25 2:30:59 PM GMT+11,I agree,Inigo W,5 (extremely realistic),4 (very realistic),,3 (moderately fun),,5 (extremely realistic),5 (extremely realistic),,3 (moderately fun),,4 (very realistic),5 (extremely realistic),,4 (very fun),,5 (extremely realistic),4 (very fun),,4 (very realistic),5 (extremely fun),,4 (very realistic),3 (moderately fun),would be a lot more fun if it was easier to understand,4 (very realistic),4 (very fun),,4 (very realistic),4 (very fun),,Rank 2,Rank 1 (most realstic),Rank 3,Rank 5,Rank 4,Rank 8 (least realistic),Rank 7,Rank 6,Rank 5,Rank 3,Rank 6,Rank 7,Rank 1 (most fun),Rank 8 (least fun),Rank 4,Rank 2,the eighth scen because i was able to do more with the physics objects provided,
+2024/10/26 10:32:49 PM GMT+11,I agree,Jeremiah S,2 (somewhat realistic),4 (very realistic),They moved at different speeds.,3 (moderately fun),It is not accurate.,5 (extremely realistic),5 (extremely realistic),,4 (very fun),,3 (moderately realistic),2 (somewhat realistic),Blue box basically stopped midair.,2 (somewhat fun),,5 (extremely realistic),1 (not at all fun),,3 (moderately realistic),3 (moderately fun),,4 (very realistic),4 (very fun),,5 (extremely realistic),5 (extremely fun),,4 (very realistic),5 (extremely fun),,Rank 4,Rank 2,Rank 5,Rank 7,Rank 6,Rank 8 (least realistic),Rank 1 (most realstic),Rank 3,Rank 5,Rank 6,Rank 8 (least fun),Rank 7,Rank 4,Rank 3,Rank 2,Rank 1 (most fun),SCENE 8 BECAUSE THE ELASTICS.,
+2024/10/26 10:34:37 PM GMT+11,I agree,Carmen S,4 (very realistic),4 (very realistic),,3 (moderately fun),,4 (very realistic),4 (very realistic),,4 (very fun),,4 (very realistic),3 (moderately realistic),Blue box doesn't show accurate drag,4 (very fun),,4 (very realistic),3 (moderately fun),,3 (moderately realistic),4 (very fun),,5 (extremely realistic),5 (extremely fun),,5 (extremely realistic),4 (very fun),,4 (very realistic),4 (very fun),,Rank 8 (least realistic),Rank 7,Rank 3,Rank 6,Rank 1 (most realstic),Rank 2,Rank 4,Rank 5,Rank 8 (least fun),Rank 6,Rank 7,Rank 4,Rank 5,Rank 3,Rank 1 (most fun),Rank 2,Scene 7 because it was cool to play with,
+2024/10/28 3:01:34 PM GMT+11,I agree,evelyn g,3 (moderately realistic),4 (very realistic),,3 (moderately fun),no,3 (moderately realistic),4 (very realistic),,4 (very fun),Speed when it comes to gravity is going to look slightly different epending on mass? so hard to tell if the cubes are realistic or not based on what they are. I suppose max gravity still feels rather slow by looking ,4 (very realistic),3 (moderately realistic),,3 (moderately fun),"It was difficult to tell with the red cube about what the density was changing, as in I assumed it was changing the mass but that might just be a wording thing",3 (moderately realistic),3 (moderately fun),"In general people are probably going to have a poor sense of what is realistic in water, however, when the cube just stops in the middle of the water, it doesnt feel very realistic",4 (very realistic),4 (very fun),Not really,4 (very realistic),3 (moderately fun),It was a lot harder to see changes with friction or gravity,3 (moderately realistic),3 (moderately fun),not really,4 (very realistic),4 (very fun),no,Rank 1 (most realstic),Rank 2,Rank 6,Rank 8 (least realistic),Rank 3,Rank 5,Rank 7,Rank 4,Rank 3,Rank 4,Rank 6,Rank 8 (least fun),Rank 2,Rank 7,Rank 5,Rank 1 (most fun),"the last one, the elasticity and magnetism had some fun interactions with each other","The on screen text is a little difficult to understand at times, also if you could reset everything back to starter value that could be useful"
+2024/10/28 9:23:55 PM GMT+11,I agree,Michael L,3 (moderately realistic),4 (very realistic),red cubes feels too slippery,2 (somewhat fun),,3 (moderately realistic),3 (moderately realistic),,4 (very fun),,4 (very realistic),2 (somewhat realistic),blue cube slows down too much,1 (not at all fun),,3 (moderately realistic),1 (not at all fun),,4 (very realistic),4 (very fun),,4 (very realistic),3 (moderately fun),difficult to move when cubes are touching the green block,4 (very realistic),3 (moderately fun),,4 (very realistic),5 (extremely fun),,Rank 5,Rank 4,Rank 8 (least realistic),Rank 7,Rank 1 (most realstic),Rank 6,Rank 2,Rank 3,Rank 6,Rank 4,Rank 7,Rank 8 (least fun),Rank 2,Rank 5,Rank 3,Rank 1 (most fun),scene 8 because I liked playing with the magnet and adding the elastic made it even more fun to play around with,the ui was too overwhelming and all the buttons got confusing sometimes
+2024/10/28 11:13:52 PM GMT+11,I agree,Wolf K,3 (moderately realistic),4 (very realistic),,2 (somewhat fun),,3 (moderately realistic),4 (very realistic),,3 (moderately fun),,4 (very realistic),3 (moderately realistic),,4 (very fun),,3 (moderately realistic),3 (moderately fun),,5 (extremely realistic),4 (very fun),,2 (somewhat realistic),3 (moderately fun),,4 (very realistic),4 (very fun),,3 (moderately realistic),4 (very fun),,Rank 4,Rank 7,Rank 8 (least realistic),Rank 6,Rank 1 (most realstic),Rank 5,Rank 3,Rank 2,Rank 8 (least fun),Rank 4,Rank 5,Rank 6,Rank 3,Rank 7,Rank 1 (most fun),Rank 2,"the seventh scene, it was just fun to play with",
